@@ -671,3 +671,80 @@ in the index html page i want hte main heading company story when clicked should
 Clicking **Company Story** (the logo or the name) now takes you back to Overview, from any screen, on phone and laptop. It doesn't reload the page, so a filings file you've opened stays open.
 
 Replace these three files in your repo: **`index.html`, `app.js` and `styles.css`**. They also include the filters and taller bars from the last change.
+
+## User
+
+okay this is good
+
+## Claude
+
+Glad you're happy with it. What's left is what gets it assessed:
+
+1. **Publish** on GitHub Pages and check the live link on your phone.
+2. **Export this chat** as Markdown into the `ai-chats` folder. Do it last, so it includes everything.
+3. **Record the video.** Don't use a script, just a few points of your own.
+4. **Submit** the live link, repo, chat and video by **Sunday 3 January, 11:59 pm**.
+
+If you'd like to practise, here's a question they're likely to ask. Answer in your own words:
+
+**The file says 2023-24 sales were ₹8.91 lakh. Why does your page show ₹8.91 crore, and when could that be wrong?**
+
+## User
+
+now i want to add the links in the readme file and the about section of the github 
+[Tarangini Packaging Private Limited | Company Story](https://company-story-phi.vercel.app/)
+this is hte link
+
+## Claude
+
+I've added the live link to `README.md`. Upload it over the old one, or paste this line under the title:
+
+```
+**Live page:** https://company-story-phi.vercel.app/
+```
+
+Also change the last line of the README, which was a note to you, to this once the folder is there:
+
+```
+My AI chats are in `ai-chats/`.
+```
+
+**For the GitHub About section:**
+1. Open your repo's main page.
+2. Click the **gear icon** next to "About", on the right.
+3. Paste the link into **Website**.
+4. In **Description**, you can use:
+
+```
+Turns a company's filings into a clear story: sales, profit, milestones and data problems.
+```
+
+5. Click **Save changes**.
+
+Your link responds, though my check couldn't run the page's scripts. **Open it in a private window on your phone** to confirm that it loads fully and doesn't ask anyone to sign in.
+
+## User
+
+## Claude
+
+Fill it in like this:
+
+**Description**
+```
+Turns a company's filings into a clear story: sales, profit, milestones and data problems.
+```
+
+**Website**
+```
+https://company-story-phi.vercel.app/
+```
+
+**Topics** (press Space or Enter after each)
+```
+javascript html css data-visualization dashboard
+```
+
+**Include in the home page:** untick **Releases** and **Packages**, since your project has neither. You can leave **Deployments** unticked, as your live link will already show under Website.
+
+Then click **Save changes**.
+
