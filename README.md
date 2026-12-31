@@ -1,9 +1,12 @@
 # Company story
 
-Turns a company's MCA-style filings (JSON) into a one-page story. The sample company and figures are made up.
+**Live page:** https://company-story-phi.vercel.app/
+
+Turns a company's MCA-style filings (JSON) into a dashboard-style story. The sample company and figures are made up.
 
 - `story.js`: reads, cleans and checks the data (no page code)
-- `app.js`: draws the page
+- `app.js`: draws the screens (overview with road map, money, owners, missing data, problems, all filings)
+- `404.html`: shown for a wrong address
 - `test.mjs`: checks the logic (`node test.mjs`)
 
 Run locally: `python3 -m http.server` and open http://localhost:8000.
@@ -18,6 +21,7 @@ Run locally: `python3 -m http.server` and open http://localhost:8000.
 ## Limits
 - "Late" uses a 30 October rule for a private company; it ignores company-specific extensions.
 - The unit check needs a year on each side, so it cannot catch a wrong unit in the first or last year.
-- Annual returns are not checked for gaps.
+- Missing annual returns means missing from the file, not proof they were never filed.
+- Road map shows milestones only; accounts and annual returns are on the other screens.
 
 Put your exported AI chats in `ai-chats/`.
