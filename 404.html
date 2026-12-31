@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232f55d4'/%3E%3Cstop offset='1' stop-color='%238148b5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Cg fill='%23fff'%3E%3Crect x='14' y='36' width='9' height='14' rx='2' opacity='.65'/%3E%3Crect x='28' y='27' width='9' height='23' rx='2' opacity='.82'/%3E%3Crect x='42' y='14' width='9' height='36' rx='2'/%3E%3C/g%3E%3C/svg%3E">
+  <!-- Styles are inline: this page can be served from any wrong address, where relative links break. -->
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px; box-sizing: border-box; text-align: center; font: 16px/1.55 system-ui, sans-serif; color: #101c33; background: radial-gradient(90% 60% at 10% 0%, #eef2ff, transparent 60%), radial-gradient(80% 60% at 100% 100%, #f5efff, transparent 60%), #fff; }
+    .code { margin: 0; font-size: clamp(5rem, 28vw, 10rem); font-weight: 800; line-height: 1; letter-spacing: -.04em; background: linear-gradient(135deg, #2f55d4, #8148b5); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    h1 { margin: 8px 0; font-size: 1.5rem; }
+    p { color: #58647a; }
+    a { display: inline-block; margin-top: 12px; padding: 12px 22px; border-radius: 10px; background: #2f55d4; color: #fff; text-decoration: none; font-weight: 600; }
+    @media (prefers-reduced-motion: no-preference) { .code { animation: float 4s ease-in-out infinite; } @keyframes float { 50% { transform: translateY(-10px); } } }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232f55d4'/%3E%3Cstop offset='1' stop-color='%238148b5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Cg fill='%23fff'%3E%3Crect x='14' y='36' width='9' height='14' rx='2' opacity='.65'/%3E%3Crect x='28' y='27' width='9' height='23' rx='2' opacity='.82'/%3E%3Crect x='42' y='14' width='9' height='36' rx='2'/%3E%3C/g%3E%3C/svg%3E" alt="Company Story" width="56" height="56">
+    <p class="code">404</p>
+    <h1>This page was not found</h1>
+    <p>The address may be mistyped, or the page may have moved.</p>
+    <a id="home" href="/">Go to the company story</a>
+  </main>
+  <script>
+    // GitHub project sites live under /repository-name/, other hosts at /.
+    if (location.hostname.endsWith(".github.io")) {
+      const repo = location.pathname.split("/")[1];
+      if (repo) document.getElementById("home").href = "/" + repo + "/";
+    }
+  </script>
+</body>
+</html>

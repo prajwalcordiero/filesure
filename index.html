@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c33">
+  <title>Company Story</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=12">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+  <aside class="side">
+    <a class="brand" href="./" aria-label="Company Story, go to Overview"><img src="favicon.svg?v=12" alt="" width="36" height="36"><span>Company <b>Story</b></span></a>
+    <div id="nav"></div>
+    <div class="actions">
+      <label class="button">Open a filings file<input id="file" type="file" accept=".json,application/json"></label>
+      <button id="reset" type="button" hidden>Back to sample</button>
+    </div>
+  </aside>
+  <main>
+    <p id="error" role="alert" hidden></p>
+    <div id="story"><p class="lede">Loading filings…</p></div>
+    <noscript>This page needs JavaScript to read the filings.</noscript>
+  </main>
+  <script type="module" src="app.js?v=12"></script>
+</body>
+</html>
